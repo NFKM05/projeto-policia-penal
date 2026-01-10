@@ -108,24 +108,6 @@ Este projeto foi desenvolvido com foco acadêmico e **não possui testes automat
 
 ---
 
-## 🤝 Contribuições
-
-Contribuições são bem-vindas!
-
-1. Faça um fork do projeto
-2. Crie uma branch (`git checkout -b feature/nova-funcionalidade`)
-3. Commit suas alterações (`git commit -m "Adiciona nova funcionalidade"`)
-4. Faça push para a branch (`git push origin feature/nova-funcionalidade`)
-5. Abra um Pull Request
-
----
-
-## 📄 Licença
-
-Este projeto é de **uso acadêmico** e educacional.
-
----
-
 ## 👨‍💻 Autor
 
 **Nicolas Moenke**
